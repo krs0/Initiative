@@ -139,5 +139,25 @@
 				"icon": "abilities/intimidatingRoar.png"
 			}
 		}
+	},
+	"core:rogue": {
+		"abilities": {
+			"ambusher": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "ambusher",
+				"val": 3,
+				"icon": "abilities/ambusher.png"
+			}
+		}
+	},
+	"core:infernalTroglodyte": {
+		"abilities": {
+			"ambusher": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "ambusher",
+				"val": 3,
+				"icon": "abilities/ambusher.png"
+			}
+		}
 	}
 }

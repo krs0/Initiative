@@ -86,6 +86,7 @@ This increases replayability and modding potential.
 
 - **Rallying Presence** (Champion, Minotaur, Minotaur King): +1 initiative for adjacent allies.
 - **Intimidating Roar** (Behemoth, Ancient Behemoth): -1 initiative for adjacent enemies.
+- **Ambusher** (Rogue, Infernal Troglodyte): +3 initiative in the first round.
 
 **Heroes, skill, town building and map object**
 

@@ -1,4 +1,15 @@
 {
+	"ambusher": {
+		"implements": "battleEvent",
+		"script": "battleEvent/ambusher",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Ambusher}\n+${val} initiative in the first round"
+	},
 	"rallyingPresence": {
 		"implements": "battleEvent",
 		"script": "battleEvent/descriptionOnly",
