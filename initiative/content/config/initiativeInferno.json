@@ -3,7 +3,7 @@
 		"initiative": 5
 	},
 	"core:familiar": {
-		"initiative": 6
+		"initiative": 7
 	},
 	"core:gog": {
 		"initiative": 6
@@ -12,10 +12,10 @@
 		"initiative": 7
 	},
 	"core:hellHound": {
-		"initiative": 6
+		"initiative": 7
 	},
 	"core:cerberus": {
-		"initiative": 7
+		"initiative": 8
 	},
 	"core:demon": {
 		"initiative": 6

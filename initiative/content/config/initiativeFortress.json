@@ -36,9 +36,9 @@
 		"initiative": 10
 	},
 	"core:hydra": {
-		"initiative": 9
+		"initiative": 7
 	},
 	"core:chaosHydra": {
-		"initiative": 10
+		"initiative": 8
 	}
 }
