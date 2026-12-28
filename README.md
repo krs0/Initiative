@@ -147,7 +147,7 @@ Several hits on the same target do not add up, they only renew the duration.
 
 ### Speed and initiative of creatures
 
-Speed is the value of the original game and is not changed by this mod. It decides how far a unit moves, initiative decides how early it acts.
+One principle of this mod so far: the speed of creatures is not changed, they only get an initiative value. Creatures with changed speed: none.
 
 Average of all 14 creatures of each faction:
 

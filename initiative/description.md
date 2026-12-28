@@ -3,6 +3,7 @@
 Adds **initiative** as a stat separate from speed. Speed decides how far a unit moves, initiative decides how early it acts.
 
 - Every creature has its own initiative value, so slow units can act early and fast units can act late.
+- The speed of creatures is not changed. This is one principle of the mod so far. Creatures with changed speed: none.
 - Units with higher initiative act first. In the wait phase the order is reversed: units with lower initiative act first.
 - New spells, artifacts, creature abilities, two heroes, a secondary skill, a town building and a map object make use of initiative.
 
