@@ -67,6 +67,7 @@ This increases replayability and modding potential.
 **Spells**
 
 - Prayer also increases initiative by 1/2/2.
+- Disease also reduces initiative by 2.
 
 ---
 

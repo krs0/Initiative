@@ -45,5 +45,25 @@
 				}
 			}
 		}
+	},
+	"core:disease": {
+		"levels": {
+			"base": {
+				"battleEffects": {
+					"illness": {
+						"bonus": {
+							"initiative": {
+								"type": "STACKS_INITIATIVE",
+								"val": -2,
+								"duration": "N_TURNS"
+							}
+						}
+					}
+				}
+			},
+			"none": {
+				"description": "{Disease}\n\nReduces the attack, defense and initiative of the affected unit by 2."
+			}
+		}
 	}
 }
