@@ -75,6 +75,7 @@ This increases replayability and modding potential.
 
 **Artifacts**
 
+- **Hourglass Pendant** (neck): +2 initiative.
 - **Necklace of Swiftness**: +1 initiative instead of +1 speed.
 
 ---

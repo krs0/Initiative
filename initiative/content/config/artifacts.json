@@ -9,5 +9,30 @@
 				"type": "STACKS_INITIATIVE"
 			}
 		}
+	},
+	"hourglassPendant": {
+		"type": [
+			"HERO"
+		],
+		"class": "MINOR",
+		"slot": "NECK",
+		"value": 4000,
+		"text": {
+			"name": "Hourglass Pendant",
+			"description": "{Hourglass Pendant}\n\nWorn about the neck, this pendant increases the initiative of all your units by 2.",
+			"event": "A dying messenger presses a small golden hourglass into your hand. Its sand never seems to run out."
+		},
+		"graphics": {
+			"image": "artifacts/hourglassPendant.png",
+			"scenarioBonus": "artifacts/hourglassPendant_scenarioBonus.png",
+			"map": "artifacts/hourglassPendant_map"
+		},
+		"bonuses": {
+			"initiative": {
+				"type": "STACKS_INITIATIVE",
+				"val": 2,
+				"valueType": "BASE_NUMBER"
+			}
+		}
 	}
 }
