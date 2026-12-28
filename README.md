@@ -151,17 +151,17 @@ Speed is the value of the original game and is not changed by this mod. It decid
 
 Average of all 14 creatures of each faction:
 
-| Faction | Average speed | Average initiative | Difference |
-| --- | :---: | :---: | :---: |
-| **Castle** | 7.4 | 7.6 | +0.2 |
-| **Rampart** | 7.4 | 7.6 | +0.2 |
-| **Tower** | 6.6 | 7.3 | +0.7 |
-| **Inferno** | 7.9 | 8.3 | +0.4 |
-| **Necropolis** | 6.8 | 7.0 | +0.2 |
-| **Dungeon** | 7.5 | 7.9 | +0.4 |
-| **Stronghold** | 6.5 | 7.6 | +1.1 |
-| **Fortress** | 6.6 | 7.4 | +0.8 |
-| **Conflux** | 8.4 | 8.4 | +0.0 |
+| Faction | Average speed | Average initiative |
+| --- | :---: | :---: |
+| **Castle** | 7.4 | 7.6 |
+| **Rampart** | 7.4 | 7.6 |
+| **Tower** | 6.6 | 7.3 |
+| **Inferno** | 7.9 | 8.3 |
+| **Necropolis** | 6.8 | 7.0 |
+| **Dungeon** | 7.5 | 7.9 |
+| **Stronghold** | 6.5 | 7.6 |
+| **Fortress** | 6.6 | 7.4 |
+| **Conflux** | 8.4 | 8.4 |
 
 #### Castle
 
