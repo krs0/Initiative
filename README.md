@@ -155,10 +155,10 @@ Average of all 14 creatures of each faction:
 | --- | :---: | :---: |
 | **Castle** | 7.4 | 7.6 |
 | **Rampart** | 7.4 | 7.6 |
-| **Tower** | 6.6 | 7.3 |
+| **Tower** | 6.6 | 7.2 |
 | **Inferno** | 7.9 | 8.3 |
-| **Necropolis** | 6.8 | 7.0 |
-| **Dungeon** | 7.5 | 7.9 |
+| **Necropolis** | 6.8 | 7.1 |
+| **Dungeon** | 7.5 | 7.8 |
 | **Stronghold** | 6.5 | 7.6 |
 | **Fortress** | 6.6 | 7.4 |
 | **Conflux** | 8.4 | 8.4 |
@@ -169,7 +169,7 @@ Average of all 14 creatures of each faction:
 | --- | :---: | :---: | --- | :---: | :---: |
 | Pikeman | 4 | **5** | Halberdier | 5 | **6** |
 | Archer | 4 | **6** | Marksman | 6 | **7** |
-| Griffin | 6 | **8** | Royal Griffin | 9 | **9** |
+| Griffin | 6 | **7** | Royal Griffin | 9 | **9** |
 | Swordsman | 5 | **6** | Crusader | 6 | **7** |
 | Monk | 5 | **6** | Zealot | 7 | **7** |
 | Cavalier | 7 | **8** | Champion | 9 | **9** |
@@ -196,7 +196,7 @@ Average of all 14 creatures of each faction:
 | Stone Golem | 3 | **4** | Iron Golem | 5 | **5** |
 | Mage | 5 | **7** | Arch Mage | 7 | **8** |
 | Genie | 7 | **9** | Master Genie | 11 | **10** |
-| Naga | 5 | **7** | Naga Queen | 7 | **8** |
+| Naga | 5 | **6** | Naga Queen | 7 | **8** |
 | Giant | 7 | **8** | Titan | 11 | **10** |
 
 #### Inferno
@@ -219,7 +219,7 @@ Average of all 14 creatures of each faction:
 | Walking Dead | 3 | **3** | Zombie | 4 | **4** |
 | Wight | 5 | **7** | Wraith | 7 | **9** |
 | Vampire | 6 | **7** | Vampire Lord | 9 | **9** |
-| Lich | 6 | **5** | Power Lich | 7 | **6** |
+| Lich | 6 | **6** | Power Lich | 7 | **7** |
 | Black Knight | 7 | **8** | Dread Knight | 9 | **9** |
 | Bone Dragon | 9 | **10** | Ghost Dragon | 14 | **12** |
 
@@ -233,7 +233,7 @@ Average of all 14 creatures of each faction:
 | Medusa | 5 | **6** | Medusa Queen | 6 | **7** |
 | Minotaur | 6 | **7** | Minotaur King | 8 | **8** |
 | Manticore | 7 | **9** | Scorpicore | 11 | **10** |
-| Red Dragon | 11 | **11** | Black Dragon | 15 | **13** |
+| Red Dragon | 11 | **11** | Black Dragon | 15 | **12** |
 
 #### Stronghold
 
