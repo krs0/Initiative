@@ -42,6 +42,10 @@
 	"spells" :
 	[
 		"config/spells.json"
+	],
+	"skills" :
+	[
+		"config/skills.json"
 	]
 }
 

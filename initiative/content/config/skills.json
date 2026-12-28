@@ -1,0 +1,66 @@
+{
+	"vigilance": {
+		"name": "Vigilance",
+		"specialty": [],
+		"gainChance": {
+			"might": 5,
+			"magic": 2
+		},
+		"basic": {
+			"description": "{Basic Vigilance}\n\nIncreases the initiative of all your units by 1.",
+			"images": {
+				"small": "vigilance/basic_small.png",
+				"medium": "vigilance/basic_medium.png",
+				"large": "vigilance/basic_large.png",
+				"scenarioBonus": "vigilance/basic_scenarioBonus.png"
+			},
+			"effects": {
+				"main": {
+					"type": "STACKS_INITIATIVE",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				}
+			}
+		},
+		"advanced": {
+			"description": "{Advanced Vigilance}\n\nIncreases the initiative of all your units by 1, and of units with ranged attack by an additional 1.",
+			"images": {
+				"small": "vigilance/advanced_small.png",
+				"medium": "vigilance/advanced_medium.png",
+				"large": "vigilance/advanced_large.png",
+				"scenarioBonus": "vigilance/advanced_scenarioBonus.png"
+			},
+			"effects": {
+				"main": {
+					"type": "STACKS_INITIATIVE",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"shooters": {
+					"type": "STACKS_INITIATIVE",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"SHOOTER_ONLY"
+					]
+				}
+			}
+		},
+		"expert": {
+			"description": "{Expert Vigilance}\n\nIncreases the initiative of all your units by 2.",
+			"images": {
+				"small": "vigilance/expert_small.png",
+				"medium": "vigilance/expert_medium.png",
+				"large": "vigilance/expert_large.png",
+				"scenarioBonus": "vigilance/expert_scenarioBonus.png"
+			},
+			"effects": {
+				"main": {
+					"type": "STACKS_INITIATIVE",
+					"val": 2,
+					"valueType": "BASE_NUMBER"
+				}
+			}
+		}
+	}
+}
