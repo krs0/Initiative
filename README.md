@@ -143,7 +143,7 @@ Several hits on the same target do not add up, they only renew the duration.
 
 ![War Camp](initiative/content/sprites/objects/warCamp_frame.png)
 
-**War Camp**: +1 initiative until the next battle.
+**War Camp**: +1 initiative until the next battle and +400 movement points on visit.
 
 ### Speed and initiative of creatures
 

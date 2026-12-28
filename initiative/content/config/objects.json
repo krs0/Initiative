@@ -17,13 +17,14 @@
 					"value": 100,
 					"rarity": 100
 				},
-				"description": "+1 initiative until the next battle",
+				"description": "+1 initiative until the next battle and +400 movement points",
 				"onVisitedMessage": "The veterans of the War Camp have already taught your troops all they can. Test their lessons in battle before you return.",
 				"visitMode": "bonus",
 				"selectMode": "selectFirst",
 				"rewards": [
 					{
-						"message": "Veterans of many wars drill your troops until every soldier reacts without thinking. Your units will have +1 initiative in the next battle.",
+						"message": "Veterans of many wars drill your troops until every soldier reacts without thinking. Your units will have +1 initiative in the next battle, and your hero gains 400 movement points for this day.",
+						"movePoints": 400,
 						"bonuses": [
 							{
 								"type": "STACKS_INITIATIVE",

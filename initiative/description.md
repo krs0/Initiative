@@ -66,7 +66,7 @@ War machines cannot be targeted by these spells. None of them changes movement.
 
 ## Map object
 
-**War Camp**: +1 initiative until the next battle.
+**War Camp**: +1 initiative until the next battle and +400 movement points on visit.
 
 ## Other changes to existing content
 
