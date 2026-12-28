@@ -159,5 +159,25 @@
 				"icon": "abilities/ambusher.png"
 			}
 		}
+	},
+	"core:halberdier": {
+		"abilities": {
+			"patient": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "patient",
+				"val": 2,
+				"icon": "abilities/patient.png"
+			}
+		}
+	},
+	"core:battleDwarf": {
+		"abilities": {
+			"patient": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "patient",
+				"val": 2,
+				"icon": "abilities/patient.png"
+			}
+		}
 	}
 }

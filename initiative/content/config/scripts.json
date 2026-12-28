@@ -10,6 +10,17 @@
 		},
 		"description": "{Ambusher}\n+${val} initiative in the first round"
 	},
+	"patient": {
+		"implements": "battleEvent",
+		"script": "battleEvent/patient",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Patient}\n+${val} initiative in the round after waiting"
+	},
 	"rallyingPresence": {
 		"implements": "battleEvent",
 		"script": "battleEvent/descriptionOnly",
