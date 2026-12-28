@@ -174,7 +174,6 @@ Average of all 14 creatures of each faction:
 | Monk | 5 | **6** | Zealot | 7 | **7** |
 | Cavalier | 7 | **8** | Champion | 9 | **9** |
 | Angel | 12 | **10** | Archangel | 18 | **13** |
-| **Average** | 6.1 | **7.0** | **Average** | 8.6 | **8.3** |
 
 #### Rampart
 
@@ -187,7 +186,6 @@ Average of all 14 creatures of each faction:
 | Dendroid Guard | 3 | **4** | Dendroid Soldier | 4 | **5** |
 | Unicorn | 7 | **8** | War Unicorn | 9 | **9** |
 | Green Dragon | 10 | **11** | Gold Dragon | 16 | **12** |
-| **Average** | 6.1 | **7.1** | **Average** | 8.7 | **8.1** |
 
 #### Tower
 
@@ -200,7 +198,6 @@ Average of all 14 creatures of each faction:
 | Genie | 7 | **9** | Master Genie | 11 | **10** |
 | Naga | 5 | **7** | Naga Queen | 7 | **8** |
 | Giant | 7 | **8** | Titan | 11 | **10** |
-| **Average** | 5.3 | **6.7** | **Average** | 7.9 | **7.9** |
 
 #### Inferno
 
@@ -213,7 +210,6 @@ Average of all 14 creatures of each faction:
 | Pit Fiend | 6 | **7** | Pit Lord | 7 | **8** |
 | Efreeti | 9 | **9** | Efreet Sultan | 13 | **11** |
 | Devil | 11 | **10** | Arch Devil | 17 | **13** |
-| **Average** | 6.7 | **7.6** | **Average** | 9.1 | **9.0** |
 
 #### Necropolis
 
@@ -226,7 +222,6 @@ Average of all 14 creatures of each faction:
 | Lich | 6 | **5** | Power Lich | 7 | **6** |
 | Black Knight | 7 | **8** | Dread Knight | 9 | **9** |
 | Bone Dragon | 9 | **10** | Ghost Dragon | 14 | **12** |
-| **Average** | 5.7 | **6.3** | **Average** | 7.9 | **7.7** |
 
 #### Dungeon
 
@@ -239,7 +234,6 @@ Average of all 14 creatures of each faction:
 | Minotaur | 6 | **7** | Minotaur King | 8 | **8** |
 | Manticore | 7 | **9** | Scorpicore | 11 | **10** |
 | Red Dragon | 11 | **11** | Black Dragon | 15 | **13** |
-| **Average** | 6.3 | **7.3** | **Average** | 8.7 | **8.4** |
 
 #### Stronghold
 
@@ -252,7 +246,6 @@ Average of all 14 creatures of each faction:
 | Roc | 7 | **9** | Thunderbird | 11 | **10** |
 | Cyclops | 6 | **7** | Cyclops King | 8 | **8** |
 | Behemoth | 6 | **8** | Ancient Behemoth | 9 | **10** |
-| **Average** | 5.4 | **7.0** | **Average** | 7.6 | **8.3** |
 
 #### Fortress
 
@@ -265,7 +258,6 @@ Average of all 14 creatures of each faction:
 | Gorgon | 5 | **6** | Mighty Gorgon | 6 | **7** |
 | Wyvern | 7 | **9** | Wyvern Monarch | 11 | **10** |
 | Hydra | 5 | **7** | Chaos Hydra | 7 | **8** |
-| **Average** | 5.6 | **6.9** | **Average** | 7.7 | **8.0** |
 
 #### Conflux
 
@@ -278,7 +270,6 @@ Average of all 14 creatures of each faction:
 | Earth Elemental | 4 | **5** | Magma Elemental | 6 | **6** |
 | Psychic Elemental | 7 | **8** | Magic Elemental | 9 | **9** |
 | Firebird | 15 | **12** | Phoenix | 21 | **15** |
-| **Average** | 7.3 | **7.7** | **Average** | 9.6 | **9.1** |
 
 #### Neutral
 
