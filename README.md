@@ -85,7 +85,7 @@ War machines cannot be targeted by these spells. None of them changes movement.
 | :---: | --- | --- | --- |
 | ![Rallying Presence](initiative/content/sprites/abilities/rallyingPresence.png) | **Rallying Presence** | Champion, Minotaur, Minotaur King | +1 initiative for adjacent allies. |
 | ![Intimidating Roar](initiative/content/sprites/abilities/intimidatingRoar.png) | **Intimidating Roar** | Behemoth, Ancient Behemoth | -1 initiative for adjacent enemies. |
-| ![Ambusher](initiative/content/sprites/abilities/ambusher.png) | **Ambusher** | Rogue, Infernal Troglodyte | +3 initiative in the first round. |
+| ![Ambusher](initiative/content/sprites/abilities/ambusher.png) | **Ambusher** | Rogue, Infernal Troglodyte | +3 initiative until its first attack or counterattack. |
 | ![Patient](initiative/content/sprites/abilities/patient.png) | **Patient** | Halberdier, Battle Dwarf | +2 initiative in the round after waiting. |
 | ![Suppression](initiative/content/sprites/spells/suppression_effect.png) | **Suppression** | Ballista | 50% chance to reduce the initiative of the target by 1. The Artillery skill improves this, see below. |
 

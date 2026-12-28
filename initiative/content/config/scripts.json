@@ -8,7 +8,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Ambusher}\n+${val} initiative in the first round"
+		"description": "{Ambusher}\n+${val} initiative until its first attack or counterattack"
 	},
 	"patient": {
 		"implements": "battleEvent",
