@@ -55,8 +55,8 @@ Adding Initiative opens new design possibilities:
 Distinct Initiative profiles can create more unique faction playstyles:
 
 - **Inferno**: fast movers but delayed reaction — reckless and impulsive.  
-- **Tower**: slow movers but high initiative — precise and methodical.  
-- **Stronghold**: both low — brute strength over speed or finesse.
+- **Tower**: slow movers with medium initiative — precise and methodical.  
+- **Stronghold**: slow movers with medium initiative — slow on their feet, quick to strike.
 
 This increases replayability and modding potential.
 
