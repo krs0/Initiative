@@ -64,6 +64,8 @@ This increases replayability and modding potential.
 
 ## New Content
 
+See [New Content](NEW_CONTENT.md) for pictures and details.
+
 **Spells**
 
 - **Alacrity** (Air, level 1): +2/+3/+4 initiative for one ally.
