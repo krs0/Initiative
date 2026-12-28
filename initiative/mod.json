@@ -6,14 +6,15 @@
 	"contact" : "",
 	"licenseName" : "Creative Commons Attribution-ShareAlike",
 	"licenseURL" : "http://creativecommons.org/licenses/by-sa/4.0/deed",
-	"version" : "1.0",
+	"version" : "1.0.1",
 	"downloadSize" : 0.1,
 	"compatibility" :
 	{
-		"min" : "1.6.0"
+		"min" : "1.8.0"
 	},
 	"changelog" :
 	{
+		"1.0.1" : [ "Requires VCMI 1.8.0 with support for initiative" ],
 		"1.0"   : [ "Initial release" ]
 	},
 	"settings" : {
