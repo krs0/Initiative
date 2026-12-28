@@ -151,6 +151,26 @@ Several hits on the same target do not add up, they only renew the duration.
 | --- | --- | --- |
 | Mage | 6 initiative | 7 initiative |
 | Arch Mage | 7 initiative | 8 initiative |
+| Centaur | 6 initiative | 7 initiative |
+| Centaur Captain | 7 initiative | 8 initiative |
+| Wood Elf | 6 initiative | 7 initiative |
+| Grand Elf | 7 initiative | 8 initiative |
+| Titan | 11 initiative | 10 initiative |
+| Imp | 5 initiative | 7 initiative |
+| Familiar | 7 initiative | 8 initiative |
+| Hell Hound | 7 initiative | 8 initiative |
+| Cerberus | 8 initiative | 9 initiative |
+| Lich | 6 initiative | 5 initiative |
+| Power Lich | 7 initiative | 6 initiative |
+| Wolf Rider | 7 initiative | 8 initiative |
+| Wolf Raider | 8 initiative | 9 initiative |
+| Behemoth | 9 initiative | 8 initiative |
+| Gorgon | 7 initiative | 6 initiative |
+| Mighty Gorgon | 8 initiative | 7 initiative |
+| Earth Elemental | 7 initiative | 5 initiative |
+| Magma Elemental | 8 initiative | 6 initiative |
+| Halfling | 5 initiative | 7 initiative |
+| Sharpshooter | 8 initiative | 10 initiative |
 | War machines and arrow towers | No initiative value | 0 initiative, same as their speed |
 | Prayer | Attack, defense and speed | Also +1 / +2 / +2 initiative |
 | Disease | -2 attack and defense | Also -2 initiative |

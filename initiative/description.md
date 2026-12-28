@@ -71,6 +71,14 @@ War machines cannot be targeted by these spells. None of them changes movement.
 
 - **Mage**: initiative increased from 6 to 7.
 - **Arch Mage**: initiative increased from 7 to 8.
+- **Rampart**: Centaur 6 to 7, Centaur Captain 7 to 8, Wood Elf 6 to 7, Grand Elf 7 to 8 initiative.
+- **Tower**: Titan 11 to 10 initiative.
+- **Inferno**: Imp 5 to 7, Familiar 7 to 8, Hell Hound 7 to 8, Cerberus 8 to 9 initiative.
+- **Necropolis**: Lich 6 to 5, Power Lich 7 to 6 initiative.
+- **Stronghold**: Wolf Rider 7 to 8, Wolf Raider 8 to 9, Behemoth 9 to 8 initiative.
+- **Fortress**: Gorgon 7 to 6, Mighty Gorgon 8 to 7 initiative.
+- **Conflux**: Earth Elemental 7 to 5, Magma Elemental 8 to 6 initiative.
+- **Neutral**: Halfling 5 to 7, Sharpshooter 8 to 10 initiative.
 - **War machines and arrow towers**: 0 initiative, same as their speed.
 - **Prayer**: also gives +1 / +2 / +2 initiative.
 - **Disease**: also reduces initiative by 2.
