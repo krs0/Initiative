@@ -8,6 +8,8 @@ Adds **initiative** as a stat separate from speed. Speed decides how far a unit 
 
 Requires VCMI 1.8.0 or later.
 
+[**Overview image of all new content**](https://github.com/krs0/Initiative/blob/main/initiative/screenshots/overview.png)
+
 ## Spells
 
 Values are listed for Basic / Advanced / Expert level of the magic school. Without the skill, a spell has the same effect as at Basic level but costs more mana.
