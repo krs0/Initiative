@@ -355,5 +355,95 @@
 				"bonus.SIEGE_WEAPON": "absolute"
 			}
 		}
+	},
+	"numbingCold": {
+		"type": "combat",
+		"targetType": "CREATURE",
+		"name": "Numbing Cold",
+		"school": {
+			"water": true
+		},
+		"level": 2,
+		"power": 10,
+		"gainChance": {},
+		"defaultGainChance": 10,
+		"animation": {
+			"hit": [
+				{
+					"defName": "C08SPW5",
+					"transparency": 0.5
+				}
+			]
+		},
+		"sounds": {
+			"cast": "ICERAY"
+		},
+		"graphics": {
+			"iconBook": "spells/numbingCold_book.png",
+			"iconScroll": "spells/numbingCold_scroll.png",
+			"iconEffect": "spells/numbingCold_effect.png",
+			"iconImmune": "spells/numbingCold_immune.png",
+			"iconScenarioBonus": "spells/numbingCold_scenarioBonus.png"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"power": 10,
+				"battleEffects": {
+					"directDamage": {
+						"type": "damage"
+					},
+					"numbness": {
+						"type": "timed",
+						"bonus": {
+							"initiative": {
+								"type": "STACKS_INITIATIVE",
+								"val": -2,
+								"duration": "N_TURNS"
+							}
+						}
+					}
+				}
+			},
+			"none": {
+				"description": "{Numbing Cold}\n\nDeals (Power x 10) + 10 damage to the selected enemy unit and reduces its initiative by 2.",
+				"cost": 10
+			},
+			"basic": {
+				"description": "{Basic Numbing Cold}\n\nDeals (Power x 10) + 10 damage to the selected enemy unit and reduces its initiative by 2.",
+				"cost": 8
+			},
+			"advanced": {
+				"description": "{Advanced Numbing Cold}\n\nDeals (Power x 10) + 20 damage to the selected enemy unit and reduces its initiative by 2.",
+				"cost": 8,
+				"power": 20
+			},
+			"expert": {
+				"description": "{Expert Numbing Cold}\n\nDeals (Power x 10) + 40 damage to the selected enemy unit and reduces its initiative by 3.",
+				"cost": 8,
+				"power": 40,
+				"battleEffects": {
+					"numbness": {
+						"bonus": {
+							"initiative": {
+								"val": -3
+							}
+						}
+					}
+				}
+			}
+		},
+		"flags": {
+			"damage": true,
+			"negative": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		}
 	}
 }
