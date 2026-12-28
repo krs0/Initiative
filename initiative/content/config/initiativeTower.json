@@ -18,10 +18,10 @@
 		"initiative": 5
 	},
 	"core:mage": {
-		"initiative": 6
+		"initiative": 7
 	},
 	"core:archMage": {
-		"initiative": 7
+		"initiative": 8
 	},
 	"core:genie": {
 		"initiative": 9
