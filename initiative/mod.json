@@ -35,6 +35,10 @@
 		"config/initiativeConflux.json",
 		"config/initiativeNeutral.json"
 	],
+	"artifacts" :
+	[
+		"config/artifacts.json"
+	],
 	"spells" :
 	[
 		"config/spells.json"

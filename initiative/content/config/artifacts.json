@@ -1,0 +1,13 @@
+{
+	"core:necklaceOfSwiftness": {
+		"text": {
+			"description": "{Necklace of Swiftness}\n\nWorn about the neck, this necklace increases the initiative of all your units by +1."
+		},
+		"bonuses": {
+			// replaces the original +1 speed bonus
+			"speed": {
+				"type": "STACKS_INITIATIVE"
+			}
+		}
+	}
+}

@@ -69,6 +69,10 @@ This increases replayability and modding potential.
 - Prayer also increases initiative by 1/2/2.
 - Disease also reduces initiative by 2.
 
+**Artifacts**
+
+- **Necklace of Swiftness**: +1 initiative instead of +1 speed.
+
 ---
 
 ## Downsides
