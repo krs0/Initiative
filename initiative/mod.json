@@ -6,7 +6,7 @@
 	"contact" : "",
 	"licenseName" : "Creative Commons Attribution-ShareAlike",
 	"licenseURL" : "http://creativecommons.org/licenses/by-sa/4.0/deed",
-	"version" : "1.0.1",
+	"version" : "1.1.0",
 	"downloadSize" : 0.1,
 	"compatibility" :
 	{
@@ -14,6 +14,19 @@
 	},
 	"changelog" :
 	{
+		"1.1.0" : [
+			"New spells: Alacrity, Lethargy, Battle Trance and Numbing Cold",
+			"New creature abilities: Rallying Presence, Intimidating Roar, Ambusher, Patient and Suppression",
+			"New artifacts: Hourglass Pendant, Leaden Shackles, Quickdraw Quiver, War Drummer's Baton and Clock of the Ages",
+			"New secondary skill: Vigilance",
+			"New heroes: Caelia (Rampart) and Murgash (Fortress)",
+			"New town building for Fortress and Inferno: Watchtower",
+			"New map object: War Camp",
+			"Artillery improves Suppression of the Ballista",
+			"Prayer, Disease and Necklace of Swiftness affect initiative",
+			"Changed initiative of several creatures",
+			"War machines and arrow towers have 0 initiative"
+		],
 		"1.0.1" : [ "Requires VCMI 1.8.0 with support for initiative" ],
 		"1.0"   : [ "Initial release" ]
 	},
