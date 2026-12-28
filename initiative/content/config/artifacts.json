@@ -122,5 +122,35 @@
 				"valueType": "BASE_NUMBER"
 			}
 		}
+	},
+	"clockOfTheAges": {
+		"type": [
+			"HERO"
+		],
+		"class": "RELIC",
+		"slot": "NECK",
+		"value": 24000,
+		"text": {
+			"name": "Clock of the Ages",
+			"description": "{Clock of the Ages}\n\nWhen the Hourglass Pendant, Leaden Shackles and War Drummer's Baton are united, they keep all their effects, and the speed penalty of the baton is removed.",
+			"event": "As the three pieces touch, they begin to tick as one."
+		},
+		"graphics": {
+			"image": "artifacts/clockOfTheAges.png",
+			"scenarioBonus": "artifacts/clockOfTheAges_scenarioBonus.png",
+			"map": "artifacts/clockOfTheAges_map"
+		},
+		"bonuses": {
+			"speed": {
+				"type": "STACKS_SPEED",
+				"val": 1,
+				"valueType": "BASE_NUMBER"
+			}
+		},
+		"components": [
+			"hourglassPendant",
+			"leadenShackles",
+			"warDrummersBaton"
+		]
 	}
 }
