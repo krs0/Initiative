@@ -82,6 +82,10 @@ This increases replayability and modding potential.
 - **Clock of the Ages**: Hourglass Pendant, Leaden Shackles and War Drummer's Baton combined, without the speed penalty.
 - **Necklace of Swiftness**: +1 initiative instead of +1 speed.
 
+**Creature abilities**
+
+- **Rallying Presence** (Champion, Minotaur, Minotaur King): +1 initiative for adjacent allies.
+
 **Heroes, skill, town building and map object**
 
 - **Vigilance**: secondary skill that raises initiative.

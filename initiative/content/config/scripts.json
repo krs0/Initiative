@@ -1,0 +1,13 @@
+{
+	"rallyingPresence": {
+		"implements": "battleEvent",
+		"script": "battleEvent/descriptionOnly",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Rallying Presence}\nAdjacent allies have +1 initiative"
+	}
+}

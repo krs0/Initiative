@@ -33,7 +33,8 @@
 		"config/initiativeStronghold.json",
 		"config/initiativeFortress.json",
 		"config/initiativeConflux.json",
-		"config/initiativeNeutral.json"
+		"config/initiativeNeutral.json",
+		"config/creatureAbilities.json"
 	],
 	"artifacts" :
 	[
@@ -46,6 +47,10 @@
 	"skills" :
 	[
 		"config/skills.json"
+	],
+	"scripts" :
+	[
+		"config/scripts.json"
 	]
 }
 

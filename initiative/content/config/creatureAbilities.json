@@ -1,0 +1,85 @@
+{
+	// The HAS_ANOTHER_BONUS_LIMITER in auras skips creatures without their own initiative.
+	// An initiative bonus from a creature ability would make them use it instead of speed.
+	"core:champion": {
+		"abilities": {
+			"initiativeAura": {
+				"type": "STACKS_INITIATIVE",
+				"val": 1,
+				"propagator": "ARMY",
+				"stacking": "rallyingPresence",
+				"limiters": [
+					{
+						"type": "UNIT_ADJACENT",
+						"creature": "core:champion"
+					},
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "STACKS_INITIATIVE",
+						"bonusSourceType": "CREATURE_ABILITY"
+					}
+				],
+				"hidden": true
+			},
+			"initiativeAuraDescription": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "rallyingPresence",
+				"icon": "abilities/rallyingPresence.png"
+			}
+		}
+	},
+	"core:minotaur": {
+		"abilities": {
+			"initiativeAura": {
+				"type": "STACKS_INITIATIVE",
+				"val": 1,
+				"propagator": "ARMY",
+				"stacking": "rallyingPresence",
+				"limiters": [
+					{
+						"type": "UNIT_ADJACENT",
+						"creature": "core:minotaur"
+					},
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "STACKS_INITIATIVE",
+						"bonusSourceType": "CREATURE_ABILITY"
+					}
+				],
+				"hidden": true
+			},
+			"initiativeAuraDescription": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "rallyingPresence",
+				"icon": "abilities/rallyingPresence.png"
+			}
+		}
+	},
+	"core:minotaurKing": {
+		"abilities": {
+			"initiativeAura": {
+				"type": "STACKS_INITIATIVE",
+				"val": 1,
+				"propagator": "ARMY",
+				"stacking": "rallyingPresence",
+				"limiters": [
+					{
+						"type": "UNIT_ADJACENT",
+						"creature": "core:minotaurKing"
+					},
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "STACKS_INITIATIVE",
+						"bonusSourceType": "CREATURE_ABILITY"
+					}
+				],
+				"hidden": true
+			},
+			"initiativeAuraDescription": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "rallyingPresence",
+				"icon": "abilities/rallyingPresence.png"
+			}
+		}
+	}
+}
