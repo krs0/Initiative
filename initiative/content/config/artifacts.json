@@ -92,5 +92,35 @@
 				]
 			}
 		}
+	},
+	"warDrummersBaton": {
+		"type": [
+			"HERO"
+		],
+		"class": "MAJOR",
+		"slot": "RIGHT_HAND",
+		"value": 8000,
+		"text": {
+			"name": "War Drummer's Baton",
+			"description": "{War Drummer's Baton}\n\nHeld in the right hand, this baton increases the initiative of all your units by 3, but reduces their speed by 1.",
+			"event": "You hear drums in the hills, yet find only a broken drum and the red baton lying across it."
+		},
+		"graphics": {
+			"image": "artifacts/warDrummersBaton.png",
+			"scenarioBonus": "artifacts/warDrummersBaton_scenarioBonus.png",
+			"map": "artifacts/warDrummersBaton_map"
+		},
+		"bonuses": {
+			"initiative": {
+				"type": "STACKS_INITIATIVE",
+				"val": 3,
+				"valueType": "BASE_NUMBER"
+			},
+			"speed": {
+				"type": "STACKS_SPEED",
+				"val": -1,
+				"valueType": "BASE_NUMBER"
+			}
+		}
 	}
 }

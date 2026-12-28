@@ -78,6 +78,7 @@ This increases replayability and modding potential.
 - **Hourglass Pendant** (neck): +2 initiative.
 - **Leaden Shackles** (misc): -1 initiative for enemy units.
 - **Quickdraw Quiver** (misc): +2 initiative for ranged units.
+- **War Drummer's Baton** (right hand): +3 initiative, -1 speed.
 - **Necklace of Swiftness**: +1 initiative instead of +1 speed.
 
 ---
