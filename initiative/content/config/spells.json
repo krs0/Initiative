@@ -445,5 +445,65 @@
 				"bonus.SIEGE_WEAPON": "absolute"
 			}
 		}
+	},
+	"suppression": {
+		"type": "ability",
+		"targetType": "NO_TARGET",
+		"name": "Suppression",
+		"school": {},
+		"level": 1,
+		"power": 0,
+		"gainChance": {},
+		"animation": {
+			"affect": [
+				{
+					"defName": "C09SPE0",
+					"verticalPosition": "bottom"
+				}
+			]
+		},
+		"sounds": {
+			"cast": "MUCKMIRE"
+		},
+		"graphics": {
+			"iconBook": "spells/suppression_book.png",
+			"iconScroll": "spells/suppression_scroll.png",
+			"iconEffect": "spells/suppression_effect.png",
+			"iconImmune": "spells/suppression_immune.png",
+			"iconScenarioBonus": "spells/suppression_scenarioBonus.png"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"power": 0,
+				"battleEffects": {
+					"suppression": {
+						"type": "timed",
+						"bonus": {
+							"initiative": {
+								"type": "STACKS_INITIATIVE",
+								"val": -2,
+								"duration": "N_TURNS"
+							}
+						}
+					}
+				}
+			},
+			"none": {
+				"description": "{Suppression}\n\nThe initiative of this unit is reduced by 2.",
+				"cost": 0
+			}
+		},
+		"flags": {
+			"negative": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		}
 	}
 }

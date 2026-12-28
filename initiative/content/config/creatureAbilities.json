@@ -179,5 +179,15 @@
 				"icon": "abilities/patient.png"
 			}
 		}
+	},
+	"core:ballista": {
+		"abilities": {
+			"suppression": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "suppression",
+				"val": 50,
+				"addInfo": [0, 1]
+			}
+		}
 	}
 }

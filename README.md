@@ -88,6 +88,7 @@ This increases replayability and modding potential.
 - **Intimidating Roar** (Behemoth, Ancient Behemoth): -1 initiative for adjacent enemies.
 - **Ambusher** (Rogue, Infernal Troglodyte): +3 initiative in the first round.
 - **Patient** (Halberdier, Battle Dwarf): +2 initiative in the round after waiting.
+- **Suppression** (Ballista): 50% chance to reduce the initiative of the target by 2.
 
 **Heroes, skill, town building and map object**
 
