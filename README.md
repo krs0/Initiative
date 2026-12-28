@@ -66,6 +66,8 @@ This increases replayability and modding potential.
 
 **Spells**
 
+- **Alacrity** (Air, level 1): +2/+3/+4 initiative for one ally.
+- **Lethargy** (Earth, level 1): -2/-3/-4 initiative for one enemy.
 - Prayer also increases initiative by 1/2/2.
 - Disease also reduces initiative by 2.
 

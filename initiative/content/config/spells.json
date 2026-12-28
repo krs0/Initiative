@@ -65,5 +65,194 @@
 				"description": "{Disease}\n\nReduces the attack, defense and initiative of the affected unit by 2."
 			}
 		}
+	},
+	"alacrity": {
+		"type": "combat",
+		"targetType": "CREATURE",
+		"name": "Alacrity",
+		"school": {
+			"air": true
+		},
+		"level": 1,
+		"power": 0,
+		"gainChance": {},
+		"defaultGainChance": 10,
+		"animation": {
+			"affect": [
+				"C15SPA0"
+			]
+		},
+		"sounds": {
+			"cast": "TAILWIND"
+		},
+		"graphics": {
+			"iconBook": "spells/alacrity_book.png",
+			"iconScroll": "spells/alacrity_scroll.png",
+			"iconEffect": "spells/alacrity_effect.png",
+			"iconImmune": "spells/alacrity_immune.png",
+			"iconScenarioBonus": "spells/alacrity_scenarioBonus.png"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"power": 0,
+				"battleEffects": {
+					"alacrity": {
+						"type": "timed",
+						"bonus": {
+							"initiative": {
+								"type": "STACKS_INITIATIVE",
+								"val": 2,
+								"duration": "N_TURNS"
+							}
+						}
+					}
+				}
+			},
+			"none": {
+				"description": "{Alacrity}\n\nIncreases the initiative of the selected unit by 2, so that it acts earlier. Does not affect movement.",
+				"cost": 6
+			},
+			"basic": {
+				"description": "{Basic Alacrity}\n\nIncreases the initiative of the selected unit by 2, so that it acts earlier. Does not affect movement.",
+				"cost": 5
+			},
+			"advanced": {
+				"description": "{Advanced Alacrity}\n\nIncreases the initiative of the selected unit by 3, so that it acts earlier. Does not affect movement.",
+				"cost": 5,
+				"battleEffects": {
+					"alacrity": {
+						"bonus": {
+							"initiative": {
+								"val": 3
+							}
+						}
+					}
+				}
+			},
+			"expert": {
+				"description": "{Expert Alacrity}\n\nIncreases the initiative of the selected unit by 4, so that it acts earlier. Does not affect movement.",
+				"cost": 5,
+				"battleEffects": {
+					"alacrity": {
+						"bonus": {
+							"initiative": {
+								"val": 4
+							}
+						}
+					}
+				}
+			}
+		},
+		"flags": {
+			"positive": true
+		},
+		"counters": {
+			"lethargy": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		}
+	},
+	"lethargy": {
+		"type": "combat",
+		"targetType": "CREATURE",
+		"name": "Lethargy",
+		"school": {
+			"earth": true
+		},
+		"level": 1,
+		"power": 0,
+		"gainChance": {},
+		"defaultGainChance": 10,
+		"animation": {
+			"affect": [
+				{
+					"defName": "C09SPE0",
+					"verticalPosition": "bottom"
+				}
+			]
+		},
+		"sounds": {
+			"cast": "MUCKMIRE"
+		},
+		"graphics": {
+			"iconBook": "spells/lethargy_book.png",
+			"iconScroll": "spells/lethargy_scroll.png",
+			"iconEffect": "spells/lethargy_effect.png",
+			"iconImmune": "spells/lethargy_immune.png",
+			"iconScenarioBonus": "spells/lethargy_scenarioBonus.png"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"power": 0,
+				"battleEffects": {
+					"lethargy": {
+						"type": "timed",
+						"bonus": {
+							"initiative": {
+								"type": "STACKS_INITIATIVE",
+								"val": -2,
+								"duration": "N_TURNS"
+							}
+						}
+					}
+				}
+			},
+			"none": {
+				"description": "{Lethargy}\n\nReduces the initiative of the selected enemy unit by 2, so that it acts later. Does not affect movement.",
+				"cost": 6
+			},
+			"basic": {
+				"description": "{Basic Lethargy}\n\nReduces the initiative of the selected enemy unit by 2, so that it acts later. Does not affect movement.",
+				"cost": 5
+			},
+			"advanced": {
+				"description": "{Advanced Lethargy}\n\nReduces the initiative of the selected enemy unit by 3, so that it acts later. Does not affect movement.",
+				"cost": 5,
+				"battleEffects": {
+					"lethargy": {
+						"bonus": {
+							"initiative": {
+								"val": -3
+							}
+						}
+					}
+				}
+			},
+			"expert": {
+				"description": "{Expert Lethargy}\n\nReduces the initiative of the selected enemy unit by 4, so that it acts later. Does not affect movement.",
+				"cost": 5,
+				"battleEffects": {
+					"lethargy": {
+						"bonus": {
+							"initiative": {
+								"val": -4
+							}
+						}
+					}
+				}
+			}
+		},
+		"flags": {
+			"negative": true
+		},
+		"counters": {
+			"alacrity": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		}
 	}
 }
