@@ -485,16 +485,48 @@
 						"bonus": {
 							"initiative": {
 								"type": "STACKS_INITIATIVE",
-								"val": -2,
-								"duration": "N_TURNS"
+								"val": -1,
+								"duration": "N_TURNS",
+								"turns": 2
 							}
 						}
 					}
 				}
 			},
 			"none": {
-				"description": "{Suppression}\n\nThe initiative of this unit is reduced by 2.",
+				"description": "{Suppression}\n\nThe initiative of this unit is reduced by 1.",
 				"cost": 0
+			},
+			"basic": {
+				"description": "{Suppression}\n\nThe initiative of this unit is reduced by 1.",
+				"cost": 0
+			},
+			"advanced": {
+				"description": "{Suppression}\n\nThe initiative of this unit is reduced by 1.",
+				"cost": 0,
+				"battleEffects": {
+					"suppression": {
+						"bonus": {
+							"initiative": {
+								"turns": 3
+							}
+						}
+					}
+				}
+			},
+			"expert": {
+				"description": "{Suppression}\n\nThe initiative of this unit is reduced by 2.",
+				"cost": 0,
+				"battleEffects": {
+					"suppression": {
+						"bonus": {
+							"initiative": {
+								"val": -2,
+								"turns": 3
+							}
+						}
+					}
+				}
 			}
 		},
 		"flags": {

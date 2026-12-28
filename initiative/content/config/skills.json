@@ -1,4 +1,63 @@
 {
+	"core:artillery": {
+		"basic": {
+			"description": "{Basic Artillery}\n\nBasic Artillery gives control of the ballista to the hero, allowing two shots with a 50% chance to inflict double damage. Every hit of the ballista reduces the initiative of the target by 1 until the end of the next round.",
+			"effects": {
+				"suppression": {
+					"type": "SPELL_AFTER_ATTACK",
+					"subtype": "suppression",
+					"val": 50,
+					"valueType": "BASE_NUMBER",
+					"addInfo": [1, 1],
+					"hidden": true,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "ballista"
+						}
+					]
+				}
+			}
+		},
+		"advanced": {
+			"description": "{Advanced Artillery}\n\nAdvanced Artillery gives control of the ballista to the hero, allowing two shots with a 75% chance to inflict double damage. Every hit of the ballista reduces the initiative of the target by 1 for the next two rounds.",
+			"effects": {
+				"suppression": {
+					"type": "SPELL_AFTER_ATTACK",
+					"subtype": "suppression",
+					"val": 50,
+					"valueType": "BASE_NUMBER",
+					"addInfo": [2, 1],
+					"hidden": true,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "ballista"
+						}
+					]
+				}
+			}
+		},
+		"expert": {
+			"description": "{Expert Artillery}\n\nExpert Artillery gives control of the ballista to the hero, allowing two shots which inflict double damage. Every hit of the ballista reduces the initiative of the target by 2 for the next two rounds.",
+			"effects": {
+				"suppression": {
+					"type": "SPELL_AFTER_ATTACK",
+					"subtype": "suppression",
+					"val": 50,
+					"valueType": "BASE_NUMBER",
+					"addInfo": [3, 1],
+					"hidden": true,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "ballista"
+						}
+					]
+				}
+			}
+		}
+	},
 	"vigilance": {
 		"name": "Vigilance",
 		"specialty": [],
