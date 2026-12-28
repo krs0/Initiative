@@ -1,0 +1,49 @@
+{
+	"core:prayer": {
+		"levels": {
+			"base": {
+				"battleEffects": {
+					"prayer": {
+						"bonus": {
+							"stacksInitiative": {
+								"type": "STACKS_INITIATIVE",
+								"val": 1,
+								"duration": "N_TURNS"
+							}
+						}
+					}
+				}
+			},
+			"none": {
+				"description": "{Prayer}\n\nBestows a bonus to the attack strength, defense strength, speed and initiative of the selected unit."
+			},
+			"basic": {
+				"description": "{Basic Prayer}\n\nBestows a bonus to the attack strength, defense strength, speed and initiative of the selected unit."
+			},
+			"advanced": {
+				"description": "{Advanced Prayer}\n\nBestows a bonus to the attack strength, defense strength, speed and initiative of the selected unit.\n\nEffect is twice that of Basic Prayer.",
+				"battleEffects": {
+					"prayer": {
+						"bonus": {
+							"stacksInitiative": {
+								"val": 2
+							}
+						}
+					}
+				}
+			},
+			"expert": {
+				"description": "{Expert Prayer}\n\nBestows a bonus to the attack strength, defense strength, speed and initiative of all friendly units.\n\nEffect is twice that of Basic Prayer.",
+				"battleEffects": {
+					"prayer": {
+						"bonus": {
+							"stacksInitiative": {
+								"val": 2
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

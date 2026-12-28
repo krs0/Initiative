@@ -62,6 +62,14 @@ This increases replayability and modding potential.
 
 ---
 
+## New Content
+
+**Spells**
+
+- Prayer also increases initiative by 1/2/2.
+
+---
+
 ## Downsides
 
 ### 1. Increased Complexity
