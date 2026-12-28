@@ -67,19 +67,152 @@ War machines cannot be targeted by these spells. None of them changes movement.
 
 **War Camp**: +1 initiative until the next battle.
 
-## Changes to existing content
+## Speed and initiative of creatures
 
-- **Mage**: initiative increased from 6 to 7.
-- **Arch Mage**: initiative increased from 7 to 8.
-- **Rampart**: Centaur 6 to 7, Centaur Captain 7 to 8, Wood Elf 6 to 7, Grand Elf 7 to 8 initiative.
-- **Tower**: Titan 11 to 10 initiative.
-- **Inferno**: Imp 5 to 7, Familiar 7 to 8, Hell Hound 7 to 8, Cerberus 8 to 9 initiative.
-- **Necropolis**: Lich 6 to 5, Power Lich 7 to 6 initiative.
-- **Stronghold**: Wolf Rider 7 to 8, Wolf Raider 8 to 9, Behemoth 9 to 8 initiative.
-- **Fortress**: Gorgon 7 to 6, Mighty Gorgon 8 to 7 initiative.
-- **Conflux**: Earth Elemental 7 to 5, Magma Elemental 8 to 6 initiative.
-- **Neutral**: Halfling 5 to 7, Sharpshooter 8 to 10 initiative.
+Speed is the value of the original game and is not changed by this mod. It decides how far a unit moves, initiative decides how early it acts.
+
+Average of all 14 creatures of each faction:
+
+```
+Faction       Speed  Initiative
+Castle          7.4         7.6
+Rampart         7.4         7.6
+Tower           6.6         7.3
+Inferno         7.9         8.3
+Necropolis      6.8         7.0
+Dungeon         7.5         7.9
+Stronghold      6.5         7.6
+Fortress        6.6         7.4
+Conflux         8.4         8.4
+```
+
+The numbers behind each creature are its speed and its initiative.
+
+### Castle
+
+```
+Pikeman              4   5    Halberdier           5   6
+Archer               4   6    Marksman             6   7
+Griffin              6   8    Royal Griffin        9   9
+Swordsman            5   6    Crusader             6   7
+Monk                 5   6    Zealot               7   7
+Cavalier             7   8    Champion             9   9
+Angel               12  10    Archangel           18  13
+```
+
+### Rampart
+
+```
+Centaur              6   7    Centaur Captain      8   8
+Dwarf                3   4    Battle Dwarf         5   5
+Wood Elf             6   7    Grand Elf            7   8
+Pegasus              8   9    Silver Pegasus      12  10
+Dendroid Guard       3   4    Dendroid Soldier     4   5
+Unicorn              7   8    War Unicorn          9   9
+Green Dragon        10  11    Gold Dragon         16  12
+```
+
+### Tower
+
+```
+Gremlin              4   5    Master Gremlin       5   6
+Stone Gargoyle       6   7    Obsidian Gargoyle    9   8
+Stone Golem          3   4    Iron Golem           5   5
+Mage                 5   7    Arch Mage            7   8
+Genie                7   9    Master Genie        11  10
+Naga                 5   7    Naga Queen           7   8
+Giant                7   8    Titan               11  10
+```
+
+### Inferno
+
+```
+Imp                  5   7    Familiar             7   8
+Gog                  4   6    Magog                6   7
+Hell Hound           7   8    Cerberus             8   9
+Demon                5   6    Horned Demon         6   7
+Pit Fiend            6   7    Pit Lord             7   8
+Efreeti              9   9    Efreet Sultan       13  11
+Devil               11  10    Arch Devil          17  13
+```
+
+### Necropolis
+
+```
+Skeleton             4   4    Skeleton Warrior     5   5
+Walking Dead         3   3    Zombie               4   4
+Wight                5   7    Wraith               7   9
+Vampire              6   7    Vampire Lord         9   9
+Lich                 6   5    Power Lich           7   6
+Black Knight         7   8    Dread Knight         9   9
+Bone Dragon          9  10    Ghost Dragon        14  12
+```
+
+### Dungeon
+
+```
+Troglodyte           4   4    Infernal Troglodyte  5   5
+Harpy                6   8    Harpy Hag            9   9
+Beholder             5   6    Evil Eye             7   7
+Medusa               5   6    Medusa Queen         6   7
+Minotaur             6   7    Minotaur King        8   8
+Manticore            7   9    Scorpicore          11  10
+Red Dragon          11  11    Black Dragon        15  13
+```
+
+### Stronghold
+
+```
+Goblin               5   5    Hobgoblin            7   7
+Wolf Rider           6   8    Wolf Raider          8   9
+Orc                  4   6    Orc Chieftain        5   7
+Ogre                 4   6    Ogre Mage            5   7
+Roc                  7   9    Thunderbird         11  10
+Cyclops              6   7    Cyclops King         8   8
+Behemoth             6   8    Ancient Behemoth     9  10
+```
+
+### Fortress
+
+```
+Gnoll                4   5    Gnoll Marauder       5   6
+Lizardman            4   6    Lizard Warrior       5   7
+Serpent Fly          9   9    Dragon Fly          13  11
+Basilisk             5   6    Greater Basilisk     7   7
+Gorgon               5   6    Mighty Gorgon        6   7
+Wyvern               7   9    Wyvern Monarch      11  10
+Hydra                5   7    Chaos Hydra          7   8
+```
+
+### Conflux
+
+```
+Pixie                7   8    Sprite               9   9
+Air Elemental        7   7    Storm Elemental      8   8
+Water Elemental      5   7    Ice Elemental        6   8
+Fire Elemental       6   7    Energy Elemental     8   9
+Earth Elemental      4   5    Magma Elemental      6   6
+Psychic Elemental    7   8    Magic Elemental      9   9
+Firebird            15  12    Phoenix             21  15
+```
+
+### Neutral
+
+```
+Gold Golem           5   5    Diamond Golem        5   6
+Azure Dragon        19  13    Crystal Dragon      16  12
+Faerie Dragon       15  11    Rust Dragon         17  13
+Enchanter            9   8    Sharpshooter         9  10
+Halfling             5   7    Peasant              3   3
+Boar                 6   5    Mummy                5   4
+Nomad                7   7    Rogue                6   7
+Troll                7   6
+```
+
+## Other changes to existing content
+
 - **War machines and arrow towers**: 0 initiative, same as their speed.
 - **Prayer**: also gives +1 / +2 / +2 initiative.
 - **Disease**: also reduces initiative by 2.
 - **Necklace of Swiftness**: gives +1 initiative instead of +1 speed.
+- **Artillery**: also improves Suppression of the Ballista.
