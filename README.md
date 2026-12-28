@@ -87,7 +87,18 @@ War machines cannot be targeted by these spells. None of them changes movement.
 | ![Intimidating Roar](initiative/content/sprites/abilities/intimidatingRoar.png) | **Intimidating Roar** | Behemoth, Ancient Behemoth | -1 initiative for adjacent enemies. |
 | ![Ambusher](initiative/content/sprites/abilities/ambusher.png) | **Ambusher** | Rogue, Infernal Troglodyte | +3 initiative in the first round. |
 | ![Patient](initiative/content/sprites/abilities/patient.png) | **Patient** | Halberdier, Battle Dwarf | +2 initiative in the round after waiting. |
-| ![Suppression](initiative/content/sprites/spells/suppression_effect.png) | **Suppression** | Ballista | 50% chance to reduce the initiative of the target by 2. |
+| ![Suppression](initiative/content/sprites/spells/suppression_effect.png) | **Suppression** | Ballista | 50% chance to reduce the initiative of the target by 1. The Artillery skill improves this, see below. |
+
+**Suppression** depends on the Artillery skill of the hero:
+
+| Artillery | Chance per hit | Initiative of the target | Duration |
+| --- | --- | --- | --- |
+| None | 50% | -1 | Until the end of the next round |
+| **Basic** | Every hit | -1 | Until the end of the next round |
+| **Advanced** | Every hit | -1 | Next two rounds |
+| **Expert** | Every hit | -2 | Next two rounds |
+
+Several hits on the same target do not add up, they only renew the duration.
 
 ### Artifacts
 
@@ -144,6 +155,7 @@ War machines cannot be targeted by these spells. None of them changes movement.
 | Prayer | Attack, defense and speed | Also +1 / +2 / +2 initiative |
 | Disease | -2 attack and defense | Also -2 initiative |
 | Necklace of Swiftness | +1 speed | +1 initiative |
+| Artillery | Improves the Ballista | Also improves Suppression of the Ballista |
 
 ---
 
