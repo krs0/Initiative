@@ -51,6 +51,10 @@
 	"scripts" :
 	[
 		"config/scripts.json"
+	],
+	"heroes" :
+	[
+		"config/heroes.json"
 	]
 }
 

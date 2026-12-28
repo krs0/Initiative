@@ -92,6 +92,7 @@ This increases replayability and modding potential.
 
 **Heroes, skill, town building and map object**
 
+- **Caelia** (Druid, Alacrity) and **Murgash** (Witch, Lethargy).
 - **Vigilance**: secondary skill that raises initiative.
 
 ---

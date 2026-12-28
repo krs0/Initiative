@@ -1,0 +1,108 @@
+{
+	"caelia": {
+		"class": "core:druid",
+		"female": true,
+		"spellbook": [
+			"alacrity"
+		],
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "airMagic",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "core:centaur",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "core:dwarf",
+				"min": 4,
+				"max": 6
+			},
+			{
+				"creature": "core:woodElf",
+				"min": 3,
+				"max": 4
+			}
+		],
+		"texts": {
+			"name": "Caelia",
+			"biography": "Caelia grew up on the high cliffs above AvLee, where a moment's delay means a long fall. She taught the wind sprites patience, and in return they taught her never to be late.",
+			"specialty": {
+				"name": "Alacrity",
+				"description": "Specialty: Alacrity",
+				"tooltip": "{Alacrity}\n\nCasts Alacrity with initiative bonus increased by 1."
+			}
+		},
+		"images": {
+			"large": "heroes/caelia_large.png",
+			"small": "heroes/caelia_small.png",
+			"specialtyLarge": "heroes/caelia_specialtyLarge.png",
+			"specialtySmall": "heroes/caelia_specialtySmall.png"
+		},
+		"specialty": {
+			"spellFixedAdditive": "alacrity",
+			"spellFixedValues": [1]
+		}
+	},
+	"murgash": {
+		"class": "core:witch",
+		"female": false,
+		"spellbook": [
+			"lethargy"
+		],
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "earthMagic",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "core:gnoll",
+				"min": 15,
+				"max": 25
+			},
+			{
+				"creature": "core:lizardman",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "core:serpentFly",
+				"min": 3,
+				"max": 5
+			}
+		],
+		"texts": {
+			"name": "Murgash",
+			"biography": "Murgash spent forty years as a ferryman in the deepest bogs of Tatalia. He learned that nobody hurries through mud, and later, how to bring the mud to others.",
+			"specialty": {
+				"name": "Lethargy",
+				"description": "Specialty: Lethargy",
+				"tooltip": "{Lethargy}\n\nCasts Lethargy with initiative penalty increased by 1."
+			}
+		},
+		"images": {
+			"large": "heroes/murgash_large.png",
+			"small": "heroes/murgash_small.png",
+			"specialtyLarge": "heroes/murgash_specialtyLarge.png",
+			"specialtySmall": "heroes/murgash_specialtySmall.png"
+		},
+		"specialty": {
+			"spellFixedAdditive": "lethargy",
+			"spellFixedValues": [-1]
+		}
+	}
+}
