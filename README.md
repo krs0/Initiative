@@ -68,6 +68,7 @@ This increases replayability and modding potential.
 
 - **Alacrity** (Air, level 1): +2/+3/+4 initiative for one ally.
 - **Lethargy** (Earth, level 1): -2/-3/-4 initiative for one enemy.
+- **Battle Trance** (Fire, level 2): +3/+4/+4 initiative and -3/-3/-2 defense for one ally.
 - Prayer also increases initiative by 1/2/2.
 - Disease also reduces initiative by 2.
 

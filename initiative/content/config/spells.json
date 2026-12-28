@@ -254,5 +254,106 @@
 				"bonus.SIEGE_WEAPON": "absolute"
 			}
 		}
+	},
+	"battleTrance": {
+		"type": "combat",
+		"targetType": "CREATURE",
+		"name": "Battle Trance",
+		"school": {
+			"fire": true
+		},
+		"level": 2,
+		"power": 0,
+		"gainChance": {},
+		"defaultGainChance": 10,
+		"animation": {
+			"affect": [
+				{
+					"effectName": "bloodlust"
+				}
+			]
+		},
+		"sounds": {
+			"cast": "BLOODLUS"
+		},
+		"graphics": {
+			"iconBook": "spells/battleTrance_book.png",
+			"iconScroll": "spells/battleTrance_scroll.png",
+			"iconEffect": "spells/battleTrance_effect.png",
+			"iconImmune": "spells/battleTrance_immune.png",
+			"iconScenarioBonus": "spells/battleTrance_scenarioBonus.png"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"power": 0,
+				"battleEffects": {
+					"battleTrance": {
+						"type": "timed",
+						"bonus": {
+							"initiative": {
+								"type": "STACKS_INITIATIVE",
+								"val": 3,
+								"duration": "N_TURNS"
+							},
+							"defence": {
+								"type": "PRIMARY_SKILL",
+								"subtype": "defence",
+								"val": -3,
+								"duration": "N_TURNS"
+							}
+						}
+					}
+				}
+			},
+			"none": {
+				"description": "{Battle Trance}\n\nIncreases the initiative of the selected unit by 3, but reduces its defense by 3.",
+				"cost": 10
+			},
+			"basic": {
+				"description": "{Basic Battle Trance}\n\nIncreases the initiative of the selected unit by 3, but reduces its defense by 3.",
+				"cost": 8
+			},
+			"advanced": {
+				"description": "{Advanced Battle Trance}\n\nIncreases the initiative of the selected unit by 4, but reduces its defense by 3.",
+				"cost": 8,
+				"battleEffects": {
+					"battleTrance": {
+						"bonus": {
+							"initiative": {
+								"val": 4
+							}
+						}
+					}
+				}
+			},
+			"expert": {
+				"description": "{Expert Battle Trance}\n\nIncreases the initiative of the selected unit by 4, but reduces its defense by 2.",
+				"cost": 8,
+				"battleEffects": {
+					"battleTrance": {
+						"bonus": {
+							"initiative": {
+								"val": 4
+							},
+							"defence": {
+								"val": -2
+							}
+						}
+					}
+				}
+			}
+		},
+		"flags": {
+			"positive": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		}
 	}
 }
