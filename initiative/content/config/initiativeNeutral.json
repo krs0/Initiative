@@ -43,5 +43,20 @@
 	},
 	"core:troll": {
 		"initiative": 6
+	},
+	"core:catapult": {
+		"initiative": 0
+	},
+	"core:ballista": {
+		"initiative": 0
+	},
+	"core:firstAidTent": {
+		"initiative": 0
+	},
+	"core:ammoCart": {
+		"initiative": 0
+	},
+	"core:arrowTower": {
+		"initiative": 0
 	}
 }
