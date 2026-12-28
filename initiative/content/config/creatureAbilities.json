@@ -81,5 +81,63 @@
 				"icon": "abilities/rallyingPresence.png"
 			}
 		}
+	},
+	"core:behemoth": {
+		"abilities": {
+			"initiativeAura": {
+				"type": "STACKS_INITIATIVE",
+				"val": -1,
+				"propagator": "BATTLE_WIDE",
+				"propagationUpdater": "BONUS_OWNER_UPDATER",
+				"stacking": "intimidatingRoar",
+				"limiters": [
+					"OPPOSITE_SIDE",
+					{
+						"type": "UNIT_ADJACENT",
+						"creature": "core:behemoth"
+					},
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "STACKS_INITIATIVE",
+						"bonusSourceType": "CREATURE_ABILITY"
+					}
+				],
+				"hidden": true
+			},
+			"initiativeAuraDescription": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "intimidatingRoar",
+				"icon": "abilities/intimidatingRoar.png"
+			}
+		}
+	},
+	"core:ancientBehemoth": {
+		"abilities": {
+			"initiativeAura": {
+				"type": "STACKS_INITIATIVE",
+				"val": -1,
+				"propagator": "BATTLE_WIDE",
+				"propagationUpdater": "BONUS_OWNER_UPDATER",
+				"stacking": "intimidatingRoar",
+				"limiters": [
+					"OPPOSITE_SIDE",
+					{
+						"type": "UNIT_ADJACENT",
+						"creature": "core:ancientBehemoth"
+					},
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "STACKS_INITIATIVE",
+						"bonusSourceType": "CREATURE_ABILITY"
+					}
+				],
+				"hidden": true
+			},
+			"initiativeAuraDescription": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "intimidatingRoar",
+				"icon": "abilities/intimidatingRoar.png"
+			}
+		}
 	}
 }

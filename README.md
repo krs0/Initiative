@@ -85,6 +85,7 @@ This increases replayability and modding potential.
 **Creature abilities**
 
 - **Rallying Presence** (Champion, Minotaur, Minotaur King): +1 initiative for adjacent allies.
+- **Intimidating Roar** (Behemoth, Ancient Behemoth): -1 initiative for adjacent enemies.
 
 **Heroes, skill, town building and map object**
 
