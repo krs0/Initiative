@@ -21,10 +21,10 @@
 		"initiative": 8
 	},
 	"core:sharpshooter": {
-		"initiative": 8
+		"initiative": 10
 	},
 	"core:halfling": {
-		"initiative": 5
+		"initiative": 7
 	},
 	"core:peasant": {
 		"initiative": 3

@@ -6,10 +6,10 @@
 		"initiative": 7
 	},
 	"core:goblinWolfRider": {
-		"initiative": 7
+		"initiative": 8
 	},
 	"core:hobgoblinWolfRider": {
-		"initiative": 8
+		"initiative": 9
 	},
 	"core:orc": {
 		"initiative": 6
@@ -36,7 +36,7 @@
 		"initiative": 8
 	},
 	"core:behemoth": {
-		"initiative": 9
+		"initiative": 8
 	},
 	"core:ancientBehemoth": {
 		"initiative": 10

@@ -24,10 +24,10 @@
 		"initiative": 9
 	},
 	"core:lich": {
-		"initiative": 6
+		"initiative": 5
 	},
 	"core:powerLich": {
-		"initiative": 7
+		"initiative": 6
 	},
 	"core:blackKnight": {
 		"initiative": 8

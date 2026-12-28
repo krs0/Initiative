@@ -1,9 +1,9 @@
 {
 	"core:imp": {
-		"initiative": 5
+		"initiative": 7
 	},
 	"core:familiar": {
-		"initiative": 7
+		"initiative": 8
 	},
 	"core:gog": {
 		"initiative": 6
@@ -12,10 +12,10 @@
 		"initiative": 7
 	},
 	"core:hellHound": {
-		"initiative": 7
+		"initiative": 8
 	},
 	"core:cerberus": {
-		"initiative": 8
+		"initiative": 9
 	},
 	"core:demon": {
 		"initiative": 6

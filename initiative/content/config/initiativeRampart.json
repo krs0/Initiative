@@ -1,9 +1,9 @@
 {
 	"core:centaur": {
-		"initiative": 6
+		"initiative": 7
 	},
 	"core:centaurCaptain": {
-		"initiative": 7
+		"initiative": 8
 	},
 	"core:dwarf": {
 		"initiative": 4
@@ -12,10 +12,10 @@
 		"initiative": 5
 	},
 	"core:woodElf": {
-		"initiative": 6
+		"initiative": 7
 	},
 	"core:grandElf": {
-		"initiative": 7
+		"initiative": 8
 	},
 	"core:pegasus": {
 		"initiative": 9
