@@ -34,5 +34,35 @@
 				"valueType": "BASE_NUMBER"
 			}
 		}
+	},
+	"leadenShackles": {
+		"type": [
+			"HERO"
+		],
+		"class": "MAJOR",
+		"slot": "MISC",
+		"value": 7000,
+		"text": {
+			"name": "Leaden Shackles",
+			"description": "{Leaden Shackles}\n\nWhile these shackles are carried, the initiative of all enemy units is reduced by 1 during combat.",
+			"event": "In an abandoned dungeon you find a pair of shackles so heavy that even looking at them makes you tired."
+		},
+		"graphics": {
+			"image": "artifacts/leadenShackles.png",
+			"scenarioBonus": "artifacts/leadenShackles_scenarioBonus.png",
+			"map": "artifacts/leadenShackles_map"
+		},
+		"bonuses": {
+			"initiative": {
+				"type": "STACKS_INITIATIVE",
+				"val": -1,
+				"valueType": "BASE_NUMBER",
+				"propagator": "BATTLE_WIDE",
+				"propagationUpdater": "BONUS_OWNER_UPDATER",
+				"limiters": [
+					"OPPOSITE_SIDE"
+				]
+			}
+		}
 	}
 }

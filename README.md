@@ -76,6 +76,7 @@ This increases replayability and modding potential.
 **Artifacts**
 
 - **Hourglass Pendant** (neck): +2 initiative.
+- **Leaden Shackles** (misc): -1 initiative for enemy units.
 - **Necklace of Swiftness**: +1 initiative instead of +1 speed.
 
 ---
