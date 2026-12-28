@@ -44,8 +44,8 @@
 		"value": 7000,
 		"text": {
 			"name": "Leaden Shackles",
-			"description": "{Leaden Shackles}\n\nWhile these shackles are carried, the initiative of all enemy units is reduced by 1 during combat.",
-			"event": "In an abandoned dungeon you find a pair of shackles so heavy that even looking at them makes you tired."
+			"description": "{Leaden Shackles}\n\nWhile this ball and chain is carried, the initiative of all enemy units is reduced by 1 during combat.",
+			"event": "In an abandoned dungeon you find a shackle chained to a leaden ball so heavy that even looking at it makes you tired."
 		},
 		"graphics": {
 			"image": "artifacts/leadenShackles.png",
