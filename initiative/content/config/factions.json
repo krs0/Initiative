@@ -1,0 +1,86 @@
+{
+	"core:fortress": {
+		"town": {
+			"buildings": {
+				"watchtower": {
+					"id": 171,
+					"name": "Watchtower",
+					"description": "The Watchtower increases the initiative of all units defending the town during a siege by 1.",
+					"cost": {
+						"wood": 5,
+						"ore": 5,
+						"gold": 1000
+					},
+					"requires": [
+						"fort"
+					],
+					"bonuses": [
+						{
+							"type": "STACKS_INITIATIVE",
+							"val": 1
+						}
+					]
+				}
+			},
+			"structures": {
+				"watchtower": {
+					"animation": "watchtower/fortress",
+					"x": 424,
+					"y": 64,
+					"z": -3,
+					"border": "watchtower/fortress_border.png",
+					"area": "watchtower/fortress_area.png"
+				}
+			},
+			"hallSlots": {
+				"modify@3": {
+					"append": [
+						"watchtower"
+					]
+				}
+			}
+		}
+	},
+	"core:inferno": {
+		"town": {
+			"buildings": {
+				"watchtower": {
+					"id": 171,
+					"name": "Watchtower",
+					"description": "The Watchtower increases the initiative of all units defending the town during a siege by 1.",
+					"cost": {
+						"wood": 5,
+						"ore": 5,
+						"gold": 1000
+					},
+					"requires": [
+						"fort"
+					],
+					"bonuses": [
+						{
+							"type": "STACKS_INITIATIVE",
+							"val": 1
+						}
+					]
+				}
+			},
+			"structures": {
+				"watchtower": {
+					"animation": "watchtower/inferno",
+					"x": 408,
+					"y": 82,
+					"z": -4,
+					"border": "watchtower/inferno_border.png",
+					"area": "watchtower/inferno_area.png"
+				}
+			},
+			"hallSlots": {
+				"modify@3": {
+					"append": [
+						"watchtower"
+					]
+				}
+			}
+		}
+	}
+}

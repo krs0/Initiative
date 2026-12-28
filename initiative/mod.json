@@ -55,6 +55,10 @@
 	"heroes" :
 	[
 		"config/heroes.json"
+	],
+	"factions" :
+	[
+		"config/factions.json"
 	]
 }
 
