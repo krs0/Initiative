@@ -95,6 +95,7 @@ This increases replayability and modding potential.
 - **Caelia** (Druid, Alacrity) and **Murgash** (Witch, Lethargy).
 - **Vigilance**: secondary skill that raises initiative.
 - **Watchtower** (Fortress, Inferno): +1 initiative for the defenders in a siege.
+- **War Camp**: +1 initiative until the next battle.
 
 ---
 

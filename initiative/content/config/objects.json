@@ -1,0 +1,49 @@
+{
+	"warCamp": {
+		"name": "War Camp",
+		"handler": "configurable",
+		"base": {
+			"sounds": {
+				"visit": [
+					"MILITARY"
+				]
+			}
+		},
+		"types": {
+			"warCamp": {
+				"aiValue": 100,
+				"rmg": {
+					"zoneLimit": 1,
+					"value": 100,
+					"rarity": 100
+				},
+				"description": "+1 initiative until the next battle",
+				"onVisitedMessage": "The veterans of the War Camp have already taught your troops all they can. Test their lessons in battle before you return.",
+				"visitMode": "bonus",
+				"selectMode": "selectFirst",
+				"rewards": [
+					{
+						"message": "Veterans of many wars drill your troops until every soldier reacts without thinking. Your units will have +1 initiative in the next battle.",
+						"bonuses": [
+							{
+								"type": "STACKS_INITIATIVE",
+								"val": 1,
+								"duration": "ONE_BATTLE",
+								"description": "War Camp +1"
+							}
+						]
+					}
+				],
+				"templates": {
+					"warCamp": {
+						"animation": "objects/warCamp",
+						"mask": [
+							"VVV",
+							"BAB"
+						]
+					}
+				}
+			}
+		}
+	}
+}

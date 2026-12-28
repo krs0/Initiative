@@ -59,6 +59,10 @@
 	"factions" :
 	[
 		"config/factions.json"
+	],
+	"objects" :
+	[
+		"config/objects.json"
 	]
 }
 
