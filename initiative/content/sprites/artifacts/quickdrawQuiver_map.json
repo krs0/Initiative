@@ -1,0 +1,11 @@
+{
+	"sequences": [
+		{
+			"group": 0,
+			"frames": [
+				"artifacts/quickdrawQuiver_mapFrame.png"
+			],
+			"generateShadow": 2
+		}
+	]
+}

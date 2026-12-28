@@ -64,5 +64,33 @@
 				]
 			}
 		}
+	},
+	"quickdrawQuiver": {
+		"type": [
+			"HERO"
+		],
+		"class": "MINOR",
+		"slot": "MISC",
+		"value": 4000,
+		"text": {
+			"name": "Quickdraw Quiver",
+			"description": "{Quickdraw Quiver}\n\nThis quiver increases the initiative of all your units with ranged attack by 2.",
+			"event": "You defeat a band of poachers. Their leader carried a quiver whose arrows leap to the hand."
+		},
+		"graphics": {
+			"image": "artifacts/quickdrawQuiver.png",
+			"scenarioBonus": "artifacts/quickdrawQuiver_scenarioBonus.png",
+			"map": "artifacts/quickdrawQuiver_map"
+		},
+		"bonuses": {
+			"initiative": {
+				"type": "STACKS_INITIATIVE",
+				"val": 2,
+				"valueType": "BASE_NUMBER",
+				"limiters": [
+					"SHOOTER_ONLY"
+				]
+			}
+		}
 	}
 }
