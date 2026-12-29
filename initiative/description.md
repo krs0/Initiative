@@ -45,7 +45,7 @@ War machines cannot be targeted by these spells. None of them changes movement.
 
 ## Secondary skill
 
-**Vigilance** raises the initiative of all units of the hero. Might heroes learn it more often than magic heroes.
+**Vigilance** raises the initiative of all units of the hero. Might heroes learn it more often than magic heroes. It is most common in Rampart, Stronghold and Inferno, and rare in Tower, Fortress and Necropolis.
 
 - **Basic**: +1 initiative.
 - **Advanced**: +1 initiative, and an additional +1 for ranged units.

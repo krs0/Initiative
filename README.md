@@ -112,7 +112,7 @@ Several hits on the same target do not add up, they only renew the duration.
 
 ### Secondary skill
 
-**Vigilance** raises the initiative of all units of the hero. Might heroes learn it more often than magic heroes.
+**Vigilance** raises the initiative of all units of the hero. Might heroes learn it more often than magic heroes. It is most common in Rampart, Stronghold and Inferno, and rare in Tower, Fortress and Necropolis.
 
 |  | Level | Effect |
 | :---: | --- | --- |

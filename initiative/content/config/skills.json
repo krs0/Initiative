@@ -63,7 +63,21 @@
 		"specialty": [],
 		"gainChance": {
 			"might": 5,
-			"magic": 2
+			"magic": 2,
+			"core:ranger": 8,
+			"core:druid": 3,
+			"core:barbarian": 7,
+			"core:battlemage": 3,
+			"core:demoniac": 7,
+			"core:heretic": 3,
+			"core:overlord": 6,
+			"core:planeswalker": 6,
+			"core:alchemist": 3,
+			"core:wizard": 1,
+			"core:beastmaster": 3,
+			"core:witch": 1,
+			"core:deathknight": 2,
+			"core:necromancer": 1
 		},
 		"basic": {
 			"description": "{Basic Vigilance}\n\nIncreases the initiative of all your units by 1.",
