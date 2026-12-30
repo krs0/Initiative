@@ -37,16 +37,7 @@
 	},
 	"creatures" :
 	[
-		"config/initiativeCastle.json",
-		"config/initiativeRampart.json",
-		"config/initiativeTower.json",
-		"config/initiativeInferno.json",
-		"config/initiativeNecropolis.json",
-		"config/initiativeDungeon.json",
-		"config/initiativeStronghold.json",
-		"config/initiativeFortress.json",
-		"config/initiativeConflux.json",
-		"config/initiativeNeutral.json",
+		"config/creatures.json",
 		"config/creatureAbilities.json"
 	],
 	"artifacts" :

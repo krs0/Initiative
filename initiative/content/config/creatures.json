@@ -1,0 +1,459 @@
+{
+	// Castle
+	"core:pikeman": {
+		"initiative": 5
+	},
+	"core:halberdier": {
+		"initiative": 6
+	},
+	"core:archer": {
+		"initiative": 6
+	},
+	"core:marksman": {
+		"initiative": 7
+	},
+	"core:griffin": {
+		"initiative": 7
+	},
+	"core:royalGriffin": {
+		"initiative": 9
+	},
+	"core:swordsman": {
+		"initiative": 6
+	},
+	"core:crusader": {
+		"initiative": 7
+	},
+	"core:monk": {
+		"initiative": 6
+	},
+	"core:zealot": {
+		"initiative": 7
+	},
+	"core:cavalier": {
+		"initiative": 8
+	},
+	"core:champion": {
+		"initiative": 9
+	},
+	"core:angel": {
+		"initiative": 10
+	},
+	"core:archangel": {
+		"initiative": 13
+	},
+
+	// Rampart
+	"core:centaur": {
+		"initiative": 7
+	},
+	"core:centaurCaptain": {
+		"initiative": 8
+	},
+	"core:dwarf": {
+		"initiative": 4
+	},
+	"core:battleDwarf": {
+		"initiative": 5
+	},
+	"core:woodElf": {
+		"initiative": 7
+	},
+	"core:grandElf": {
+		"initiative": 8
+	},
+	"core:pegasus": {
+		"initiative": 9
+	},
+	"core:silverPegasus": {
+		"initiative": 10
+	},
+	"core:dendroidGuard": {
+		"initiative": 4
+	},
+	"core:dendroidSoldier": {
+		"initiative": 5
+	},
+	"core:unicorn": {
+		"initiative": 8
+	},
+	"core:warUnicorn": {
+		"initiative": 9
+	},
+	"core:greenDragon": {
+		"initiative": 11
+	},
+	"core:goldDragon": {
+		"initiative": 12
+	},
+
+	// Tower
+	"core:gremlin": {
+		"initiative": 5
+	},
+	"core:masterGremlin": {
+		"initiative": 6
+	},
+	"core:stoneGargoyle": {
+		"initiative": 7
+	},
+	"core:obsidianGargoyle": {
+		"initiative": 8
+	},
+	"core:ironGolem": {
+		"initiative": 4
+	},
+	"core:stoneGolem": {
+		"initiative": 5
+	},
+	"core:mage": {
+		"initiative": 7
+	},
+	"core:archMage": {
+		"initiative": 8
+	},
+	"core:genie": {
+		"initiative": 9
+	},
+	"core:masterGenie": {
+		"initiative": 10
+	},
+	"core:naga": {
+		"initiative": 6
+	},
+	"core:nagaQueen": {
+		"initiative": 8
+	},
+	"core:giant": {
+		"initiative": 8
+	},
+	"core:titan": {
+		"initiative": 10
+	},
+
+	// Inferno
+	"core:imp": {
+		"initiative": 7
+	},
+	"core:familiar": {
+		"initiative": 8
+	},
+	"core:gog": {
+		"initiative": 6
+	},
+	"core:magog": {
+		"initiative": 7
+	},
+	"core:hellHound": {
+		"initiative": 8
+	},
+	"core:cerberus": {
+		"initiative": 9
+	},
+	"core:demon": {
+		"initiative": 6
+	},
+	"core:hornedDemon": {
+		"initiative": 7
+	},
+	"core:pitFiend": {
+		"initiative": 7
+	},
+	"core:pitLord": {
+		"initiative": 8
+	},
+	"core:efreet": {
+		"initiative": 9
+	},
+	"core:efreetSultan": {
+		"initiative": 11
+	},
+	"core:devil": {
+		"initiative": 10
+	},
+	"core:archDevil": {
+		"initiative": 13
+	},
+
+	// Necropolis
+	"core:skeleton": {
+		"initiative": 4
+	},
+	"core:skeletonWarrior": {
+		"initiative": 5
+	},
+	"core:walkingDead": {
+		"initiative": 3
+	},
+	"core:zombieLord": {
+		"initiative": 4
+	},
+	"core:wight": {
+		"initiative": 7
+	},
+	"core:wraith": {
+		"initiative": 9
+	},
+	"core:vampire": {
+		"initiative": 7
+	},
+	"core:vampireLord": {
+		"initiative": 9
+	},
+	"core:lich": {
+		"initiative": 6
+	},
+	"core:powerLich": {
+		"initiative": 7
+	},
+	"core:blackKnight": {
+		"initiative": 8
+	},
+	"core:dreadKnight": {
+		"initiative": 9
+	},
+	"core:boneDragon": {
+		"initiative": 10
+	},
+	"core:ghostDragon": {
+		"initiative": 12
+	},
+
+	// Dungeon
+	"core:troglodyte": {
+		"initiative": 4
+	},
+	"core:infernalTroglodyte": {
+		"initiative": 5
+	},
+	"core:harpy": {
+		"initiative": 8
+	},
+	"core:harpyHag": {
+		"initiative": 9
+	},
+	"core:beholder": {
+		"initiative": 6
+	},
+	"core:evilEye": {
+		"initiative": 7
+	},
+	"core:medusa": {
+		"initiative": 6
+	},
+	"core:medusaQueen": {
+		"initiative": 7
+	},
+	"core:minotaur": {
+		"initiative": 7
+	},
+	"core:minotaurKing": {
+		"initiative": 8
+	},
+	"core:manticore": {
+		"initiative": 9
+	},
+	"core:scorpicore": {
+		"initiative": 10
+	},
+	"core:redDragon": {
+		"initiative": 11
+	},
+	"core:blackDragon": {
+		"initiative": 12
+	},
+
+	// Stronghold
+	"core:goblin": {
+		"initiative": 5
+	},
+	"core:hobgoblin": {
+		"initiative": 7
+	},
+	"core:goblinWolfRider": {
+		"initiative": 8
+	},
+	"core:hobgoblinWolfRider": {
+		"initiative": 9
+	},
+	"core:orc": {
+		"initiative": 6
+	},
+	"core:orcChieftain": {
+		"initiative": 7
+	},
+	"core:ogre": {
+		"initiative": 6
+	},
+	"core:ogreMage": {
+		"initiative": 7
+	},
+	"core:roc": {
+		"initiative": 9
+	},
+	"core:thunderbird": {
+		"initiative": 10
+	},
+	"core:cyclop": {
+		"initiative": 7
+	},
+	"core:cyclopKing": {
+		"initiative": 8
+	},
+	"core:behemoth": {
+		"initiative": 8
+	},
+	"core:ancientBehemoth": {
+		"initiative": 10
+	},
+
+	// Fortress
+	"core:gnoll": {
+		"initiative": 5
+	},
+	"core:gnollMarauder": {
+		"initiative": 6
+	},
+	"core:lizardman": {
+		"initiative": 6
+	},
+	"core:lizardWarrior": {
+		"initiative": 7
+	},
+	"core:serpentFly": {
+		"initiative": 9
+	},
+	"core:fireDragonFly": {
+		"initiative": 11
+	},
+	"core:basilisk": {
+		"initiative": 6
+	},
+	"core:greaterBasilisk": {
+		"initiative": 7
+	},
+	"core:gorgon": {
+		"initiative": 6
+	},
+	"core:mightyGorgon": {
+		"initiative": 7
+	},
+	"core:wyvern": {
+		"initiative": 9
+	},
+	"core:wyvernMonarch": {
+		"initiative": 10
+	},
+	"core:hydra": {
+		"initiative": 7
+	},
+	"core:chaosHydra": {
+		"initiative": 8
+	},
+
+	// Conflux
+	"core:pixie": {
+		"initiative": 8
+	},
+	"core:sprite": {
+		"initiative": 9
+	},
+	"core:airElemental": {
+		"initiative": 7
+	},
+	"core:stormElemental": {
+		"initiative": 8
+	},
+	"core:waterElemental": {
+		"initiative": 7
+	},
+	"core:iceElemental": {
+		"initiative": 8
+	},
+	"core:fireElemental": {
+		"initiative": 7
+	},
+	"core:energyElemental": {
+		"initiative": 9
+	},
+	"core:earthElemental": {
+		"initiative": 5
+	},
+	"core:magmaElemental": {
+		"initiative": 6
+	},
+	"core:psychicElemental": {
+		"initiative": 8
+	},
+	"core:magicElemental": {
+		"initiative": 9
+	},
+	"core:firebird": {
+		"initiative": 12
+	},
+	"core:phoenix": {
+		"initiative": 15
+	},
+
+	// Neutral
+	"core:goldGolem": {
+		"initiative": 5
+	},
+	"core:diamondGolem": {
+		"initiative": 6
+	},
+	"core:azureDragon": {
+		"initiative": 13
+	},
+	"core:crystalDragon": {
+		"initiative": 12
+	},
+	"core:fairieDragon": {
+		"initiative": 11
+	},
+	"core:rustDragon": {
+		"initiative": 13
+	},
+	"core:enchanter": {
+		"initiative": 8
+	},
+	"core:sharpshooter": {
+		"initiative": 10
+	},
+	"core:halfling": {
+		"initiative": 7
+	},
+	"core:peasant": {
+		"initiative": 3
+	},
+	"core:boar": {
+		"initiative": 5
+	},
+	"core:mummy": {
+		"initiative": 4
+	},
+	"core:nomad": {
+		"initiative": 7
+	},
+	"core:rogue": {
+		"initiative": 7
+	},
+	"core:troll": {
+		"initiative": 6
+	},
+	"core:catapult": {
+		"initiative": 0
+	},
+	"core:ballista": {
+		"initiative": 0
+	},
+	"core:firstAidTent": {
+		"initiative": 0
+	},
+	"core:ammoCart": {
+		"initiative": 0
+	},
+	"core:arrowTower": {
+		"initiative": 0
+	}
+}
