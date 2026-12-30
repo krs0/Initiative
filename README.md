@@ -83,10 +83,10 @@ War machines cannot be targeted by these spells. None of them changes movement.
 
 |  | Ability | Creatures | Effect |
 | :---: | --- | --- | --- |
-| ![Rallying Presence](initiative/content/sprites/abilities/rallyingPresence.png) | **Rallying Presence** | Champion, Minotaur, Minotaur King | +1 initiative for adjacent allies. |
+| ![Rallying Presence](initiative/content/sprites/abilities/rallyingPresence.png) | **Rallying Presence** | Centaur Captain | +1 initiative for adjacent allies. |
 | ![Intimidating Roar](initiative/content/sprites/abilities/intimidatingRoar.png) | **Intimidating Roar** | Behemoth, Ancient Behemoth | -1 initiative for adjacent enemies. |
-| ![Ambusher](initiative/content/sprites/abilities/ambusher.png) | **Ambusher** | Rogue, Infernal Troglodyte | +3 initiative until its first attack or counterattack. |
-| ![Patient](initiative/content/sprites/abilities/patient.png) | **Patient** | Halberdier, Battle Dwarf | +2 initiative in the round after waiting. |
+| ![Ambusher](initiative/content/sprites/abilities/ambusher.png) | **Ambusher** | Rogue, Hobgoblin | +3 initiative until its first attack or counterattack. |
+| ![Patient](initiative/content/sprites/abilities/patient.png) | **Patient** | Gnoll Marauder | +2 initiative in the round after waiting. |
 | ![Suppression](initiative/content/sprites/spells/suppression_effect.png) | **Suppression** | Ballista | 50% chance to reduce the initiative of the target by 1. The Artillery skill improves this, see below. |
 
 **Suppression** depends on the Artillery skill of the hero:
@@ -239,7 +239,7 @@ Average of all 14 creatures of each faction:
 
 | Creature | Speed | Initiative | Upgrade | Speed | Initiative |
 | --- | :---: | :---: | --- | :---: | :---: |
-| Goblin | 5 | **5** | Hobgoblin | 7 | **7** |
+| Goblin | 5 | **5** | Hobgoblin | 7 | **6** |
 | Wolf Rider | 6 | **8** | Wolf Raider | 8 | **9** |
 | Orc | 4 | **6** | Orc Chieftain | 5 | **7** |
 | Ogre | 4 | **6** | Ogre Mage | 5 | **7** |

@@ -24,10 +24,10 @@ War machines cannot be targeted by these spells. None of them changes movement.
 
 ## Creature abilities
 
-- **Rallying Presence** (Champion, Minotaur, Minotaur King): +1 initiative for adjacent allies.
+- **Rallying Presence** (Centaur Captain): +1 initiative for adjacent allies.
 - **Intimidating Roar** (Behemoth, Ancient Behemoth): -1 initiative for adjacent enemies.
-- **Ambusher** (Rogue, Infernal Troglodyte): +3 initiative until its first attack or counterattack.
-- **Patient** (Halberdier, Battle Dwarf): +2 initiative in the round after waiting.
+- **Ambusher** (Rogue, Hobgoblin): +3 initiative until its first attack or counterattack.
+- **Patient** (Gnoll Marauder): +2 initiative in the round after waiting.
 - **Suppression** (Ballista): 50% chance to reduce the initiative of the target by 1 until the end of the next round. The Artillery skill improves it:
   - Basic: every hit, -1 until the end of the next round.
   - Advanced: every hit, -1 for the next two rounds.
